@@ -148,3 +148,4 @@ php tests/passwords_test.php
 ## Additional Documentation
 
 See [README_XAMPP.md](README_XAMPP.md) for XAMPP-specific setup instructions.
+<img width="854" height="691" alt="Screenshot 2026-12-21 225915" src="https://github.com/user-attachments/assets/470a4c2f-87c6-47fa-b9a7-56870ea6be60" />
