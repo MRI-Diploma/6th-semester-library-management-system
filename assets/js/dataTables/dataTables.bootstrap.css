@@ -1,0 +1,2 @@
+.dataTables_wrapper .dt-controls { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; gap: 12px; font-size: 13px; }
+.dataTables_wrapper input[type="search"] { padding: 5px 10px; border: 1px solid #ccc; border-radius: 4px; width: 220px; }
